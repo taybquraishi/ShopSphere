@@ -33,6 +33,33 @@ for managing products and inventory.
 3. Run ShopSphere.java.
 4. Use the console menu to manage products.
 
+## Week 2 – Order Management & File Storage
+
+In Week 2, ShopSphere was improved by adding order management and file storage functionality.
+
+### New Features
+- Place customer orders.
+- Manage order items.
+- View order history.
+- Validate product stock before placing orders.
+- Save product and order data to files.
+- Load saved data when the application starts.
+- Maintain data between program sessions.
+
+### New Classes
+- **Order.java:** Represents customer orders.
+- **OrderItem.java:** Represents individual items in an order.
+- **OrderService.java:** Handles order management operations.
+- **FileStorage.java:** Handles saving and loading application data.
+
+### Concepts Learned
+- Object-Oriented Programming (OOP)
+- Java Collections
+- File Handling
+- Data Persistence
+- Input Validation
+- Class Relationships
+
 ## Author
 
 Tayeb Quraishi
