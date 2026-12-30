@@ -9,7 +9,9 @@ import java.util.ArrayList;
 public class Inventory {
   
     private List<Product> products = new ArrayList<>();
-
+    public List<Product> getProducts() {
+    return products;
+      }
     public void addProduct(Product product) {
 
     products.add(product);
